@@ -246,50 +246,6 @@ Implementation-related logs and additional tool output are provided for referenc
 
 ---
 
-# 📁 Repository Structure
-
-```text
-Massive-MIMO-Digital-Beamformer/
-│
-├── README.md
-│
-├── images/
-│   ├── simulation_waveform.png
-│   ├── simulation_waveform_detail.png
-│   ├── synthesis_console.png
-│   ├── synthesis_terminal.png
-│   ├── floorplan.png
-│   ├── powerplan.png
-│   ├── placement.png
-│   ├── placement_detail.png
-│   ├── cts.png
-│   ├── routing.png
-│   ├── routing_detail.png
-│   ├── drc.png
-│   ├── drc1.png
-│   ├── connectivity.png
-│   ├── setup.png
-│   ├── setup1.png
-│   ├── hold_analysis.png
-│   ├── hold_analysis_report.png
-│   ├── design_check.png
-│   ├── design_check_detail.png
-│   └── implementation_log.png
-│
-├── reports/
-│   ├── beamformer_top_cell.rpt
-│   ├── beamformer_top_gates.rpt
-│   ├── beamformer_top_clock_gating.rpt
-│   ├── beamformer_top_timing.rpt
-│   ├── beamformer_top_power.rpt
-│   └── beamformer_top_check_design.rpt
-│
-└── rtl/
-    └── RTL source files (if included)
-```
-
----
-
 # 🛠️ EDA Tools & Technologies
 
 | Tool / Technology | Application |
