@@ -41,27 +41,6 @@ The Massive MIMO Digital Beamformer is implemented using a modular architecture 
 - Back-Substitution Processing Unit
 - Integrated Beamformer Top Module
 
-**Top Module:** `beamformer_top`
-
----
-
-## 🔄 ASIC RTL-to-GDSII Design Flow
-
-```mermaid
-flowchart TD
-    A[RTL Design - Verilog HDL] --> B[Functional Verification]
-    B --> C[RTL Synthesis - Cadence Genus]
-    C --> D[Floorplanning]
-    D --> E[Power Planning]
-    E --> F[Placement]
-    F --> G[Clock Tree Synthesis]
-    G --> H[Routing]
-    H --> I[Design Rule Checks]
-    I --> J[Connectivity Checks]
-    J --> K[Timing Analysis]
-    K --> L[Power Analysis]
-```
-
 ---
 
 # ⚙️ Implementation Stages
@@ -76,8 +55,6 @@ The Massive MIMO Digital Beamformer was developed using Verilog HDL with a modul
 - MAC-based processing
 - CORDIC-based computation
 - Integrated top-level design
-
-**Top Module:** `beamformer_top`
 
 ---
 
